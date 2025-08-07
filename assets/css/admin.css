@@ -1,0 +1,16 @@
+/* এডমিন প্যানেল স্টাইল */
+.wrap {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+#student-table {
+    margin-top: 20px;
+}
+
+.student-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
